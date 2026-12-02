@@ -22,9 +22,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 43e3af5a6d753e6124acf1d56e99497f6b9c4cd9
+source-git-commit: 042d1c46026ea8994a2b639f64b1dc2bde344cd4
 workflow-type: tm+mt
-source-wordcount: '3598'
+source-wordcount: '3550'
 ht-degree: 0%
 ---
 # Administración de archivos y carpetas {#id2116G0L08XA}
@@ -82,17 +82,16 @@ Una vez finalizada la operación, se activa una notificación de éxito o error 
 
   Si elige la opción **Conservar ambos archivos\(s\)**, se crea una nueva copia del archivo con el sufijo \(como filename0.extension\). También se asigna un nuevo UUID al archivo recién copiado.
 
-  Con la opción Sobrescribir archivo existente\(s\), si elige la opción para crear una versión a partir de la copia de trabajo existente, también se crea una nueva versión a partir de la copia de trabajo del documento.
-
   >[!NOTE]
   >
-  > **El administrador debe habilitar la característica Crear nueva versión para el archivo cargado**. Si esta función está habilitada, se crea una nueva versión para el archivo cargado. Si la opción no está seleccionada, no se crea una versión del archivo cargado. Para obtener más información, vea la sección *Crear nueva versión para el archivo cargado* en Instalar y configurar Adobe Experience Manager Guides as a Cloud Service.
+  ><i>Nota: Se creará una nueva versión para el archivo cargado.</i> Este mensaje aparece cuando el administrador habilita la característica **Crear nueva versión para el archivo cargado (create.ver.new.content)**. Cuando esta función está habilitada, se crea una nueva versión para el archivo cargado. Para obtener más información, consulte la sección [Crear nueva versión para el archivo cargado](../install-conf-guide/version-management.md#create-new-version-for-uploaded-file) en el artículo Administración de versiones.
+
 
   Si un archivo ya está desprotegido para ediciones por otro usuario e intenta cargar y sobrescribir el archivo existente, se producirá un error y se mostrará un error.
 
   >[!NOTE]
   >
-  >El administrador debe deshabilitar la característica **Sobrescribir archivo desprotegido al cargar**. Si esta característica está habilitada, puede sobrescribir los archivos desprotegidos. Si la función no está habilitada, no se podrá sobrescribir un archivo desprotegido. Para obtener más información, vea la sección *Sobrescribir archivo desprotegido al cargar* en Instalar y configurar Adobe Experience Manager Guides as a Cloud Service.
+  >El administrador debe deshabilitar la característica **Sobrescribir archivo desprotegido al cargar**. Si esta característica está habilitada, puede sobrescribir los archivos desprotegidos. Si la función no está habilitada, no se podrá sobrescribir un archivo desprotegido. Para obtener más información, vea la sección [Sobrescribir archivo desprotegido al cargar](../install-conf-guide/version-management.md#overwrite-checked-out-file-on-upload) en el artículo Administración de versiones.
 
 
 - *Arrastrar y soltar archivos en una ubicación diferente*: Se crea una copia nueva del archivo y también se le asigna un nuevo UUID en la nueva ubicación. En este caso, el nombre de archivo es el mismo que el nombre de archivo original.
@@ -106,7 +105,7 @@ Una vez finalizada la operación, se activa una notificación de éxito o error 
 
 Cuando se sobrescribe el archivo, no se produce ningún cambio en el nombre del archivo o en su UUID.
 
-**El administrador debe habilitar la característica Crear nueva versión para el archivo cargado**. Si esta función está habilitada, se crea una nueva versión para el archivo cargado. Si la opción no está seleccionada, no se crea una versión del archivo cargado. Para obtener más información, vea la sección *Crear nueva versión para el archivo cargado* en Instalar y configurar Adobe Experience Manager Guides as a Cloud Service.
+><i>Nota: Se creará una nueva versión para el archivo cargado.</i> Este mensaje aparece cuando el administrador habilita la característica **Crear nueva versión para el archivo cargado (create.ver.new.content)**. Cuando esta función está habilitada, se crea una nueva versión para el archivo cargado. Para obtener más información, consulte la sección [Crear nueva versión para el archivo cargado](../install-conf-guide/version-management.md#create-new-version-for-uploaded-file) en el artículo Administración de versiones.
 
 
 *Arrastrar y soltar archivo en otra ubicación*: se le dan las opciones para **Sobrescribir archivo existente\(s\)**, **Mover archivo\(s\) a una nueva ubicación**.
@@ -117,7 +116,7 @@ Si elige la opción **Sobrescribir archivo existente\(s\)**, el archivo que se e
 
 Si elige la opción **Mover archivo\(s\) a la nueva ubicación**, el archivo existente se mueve a la ubicación actual y luego se sobrescribe con el archivo que se está cargando. Al mover un archivo a la nueva ubicación, no se rompen las referencias existentes desde o hacia el archivo.
 
-Con reemplazar o mover los archivos, si elige la opción de crear una versión a partir de la copia existente, se crea una nueva versión a partir de la copia de trabajo del documento; el nuevo archivo se reemplaza en la ubicación existente o se mueve a la nueva ubicación.
+><i>Nota: Se creará una nueva versión para el archivo cargado.</i> Este mensaje aparece cuando el administrador habilita la característica **Crear nueva versión para el archivo cargado (create.ver.new.content)**. Cuando esta función está habilitada, se crea una nueva versión para el archivo cargado. Para obtener más información, consulte la sección [Crear nueva versión para el archivo cargado](../install-conf-guide/version-management.md#create-new-version-for-uploaded-file) en el artículo Administración de versiones.
 
 ## Mover archivos por lotes {#move-files-bulk}
 
@@ -146,9 +145,9 @@ Debe tener en cuenta los siguientes puntos antes de ejecutar el proceso por lote
 
 Para mover archivos de forma masiva, realice los siguientes pasos:
 
-1. Seleccione el logotipo de Adobe Experience Manager en la parte superior y elija **Herramientas**.
-1. Seleccione **Guías** de la lista de herramientas.
-1. Seleccione el mosaico **Herramienta de movimiento en lotes**.
+1. Select el logotipo de Adobe Experience Manager en la parte superior y elige **Herramientas**.
+1. Select **Guías** de la lista de herramientas.
+1. Select el mosaico **Herramienta de movimiento en lotes**.
 1. La página Herramienta de movimiento en lote se muestra en función de la configuración. Proporcione los siguientes detalles en la página **Herramienta de movimiento masivo**:
 
    <details>
@@ -168,7 +167,7 @@ Para mover archivos de forma masiva, realice los siguientes pasos:
 
    - **Ruta de Source\(s\)**: especifique la ubicación de las carpetas que desea mover.
 
-     - Seleccionar **carpeta de exploración**  <img src="images/browse-folder-icon.svg" width="25"> para abrir el cuadro de diálogo **Seleccionar ruta**. Seleccione las carpetas que desee mover y elija **Seleccionar** para completar el proceso. Puede seleccionar varias carpetas colocadas en diferentes ubicaciones en el explorador de rutas. Se conservará la ruta de las carpetas seleccionadas, lo que le permite revisarlas o modificarlas fácilmente cuando vuelva a abrir el cuadro de diálogo.
+     - Select **Examinar carpeta**  <img src="images/browse-folder-icon.svg" width="25"> para abrir el cuadro de diálogo **Ruta de Select**. Select usa las carpetas que deseas mover y elige **Select** para completar el proceso. Puede seleccionar varias carpetas colocadas en diferentes ubicaciones en el explorador de rutas. Se conservará la ruta de las carpetas seleccionadas, lo que le permite revisarlas o modificarlas fácilmente cuando vuelva a abrir el cuadro de diálogo.
 
      - También puede escribir o copiar y pegar la ubicación de origen. Pulse Intro para añadir la carpeta a la lista.
 
@@ -178,13 +177,13 @@ Para mover archivos de forma masiva, realice los siguientes pasos:
 
    - **Ruta de destino**: especifique la ubicación a la que desea mover las carpetas de origen.
 
-     - Seleccionar **carpeta de exploración** <img src="images/browse-folder-icon.svg" width="25"> para abrir el cuadro de diálogo examinar archivo. Seleccione la ubicación a la que desea mover las carpetas de origen. y elija Seleccionar para completar el proceso.
+     - Select **Examinar carpeta** <img src="images/browse-folder-icon.svg" width="25"> para abrir el cuadro de diálogo examinar archivo. Select especifica la ubicación a la que desea mover las carpetas de origen. y elija Select para completar el proceso.
      - También puede escribir o copiar y pegar la ruta de destino.
 
      La carpeta seleccionada se muestra junto con su ruta en el cuadro de texto.
 
 
-   - Seleccionar **movimiento masivo**.
+   - Select **movimiento masivo**.
 
      El sistema comienza a mover archivos desde la ubicación de origen a la de destino. Una vez finalizado el proceso, se muestra un resumen del proceso de movimiento a la derecha de la página.
 
@@ -217,7 +216,7 @@ Para mover archivos de forma masiva, realice los siguientes pasos:
 
    - **Ruta de Source\(s\)**: especifique la ubicación de las carpetas que desea mover.
 
-     - Seleccionar **carpeta de exploración**  <img src="images/browse-folder-icon.svg" width="25"> para abrir el cuadro de diálogo **Seleccionar ruta**. Seleccione las carpetas que desee mover y elija **Seleccionar** para completar el proceso. Puede seleccionar varias carpetas colocadas en diferentes ubicaciones en el explorador de rutas. Se conservará la ruta de las carpetas seleccionadas, lo que le permite revisarlas o modificarlas fácilmente cuando vuelva a abrir el cuadro de diálogo.
+     - Select **Examinar carpeta**  <img src="images/browse-folder-icon.svg" width="25"> para abrir el cuadro de diálogo **Ruta de Select**. Select usa las carpetas que deseas mover y elige **Select** para completar el proceso. Puede seleccionar varias carpetas colocadas en diferentes ubicaciones en el explorador de rutas. Se conservará la ruta de las carpetas seleccionadas, lo que le permite revisarlas o modificarlas fácilmente cuando vuelva a abrir el cuadro de diálogo.
 
      - También puede escribir o copiar y pegar la ubicación de origen. Pulse Intro para añadir la carpeta a la lista.
 
@@ -227,12 +226,12 @@ Para mover archivos de forma masiva, realice los siguientes pasos:
 
    - **Ruta de destino**: especifique la ubicación a la que desea mover las carpetas de origen.
 
-     - Seleccionar **carpeta de exploración** <img src="images/browse-folder-icon.svg" width="25"> para abrir el cuadro de diálogo examinar archivo. Seleccione la ubicación a la que desea mover las carpetas de origen. y elija Seleccionar para completar el proceso.
+     - Select **Examinar carpeta** <img src="images/browse-folder-icon.svg" width="25"> para abrir el cuadro de diálogo examinar archivo. Select especifica la ubicación a la que desea mover las carpetas de origen. y elija Select para completar el proceso.
      - También puede escribir o copiar y pegar la ruta de destino.
 
        La carpeta seleccionada se muestra junto con su ruta en el cuadro de texto.
 
-   - Seleccionar **movimiento masivo**.
+   - Select **movimiento masivo**.
 
      El sistema comienza a mover archivos desde la ubicación de origen a la de destino. Una vez finalizado el proceso, se muestra un resumen del proceso de movimiento a la derecha de la página.
      ![](images/bulk-move-summary-non-uuid.png){width="650" align="center"}
@@ -264,7 +263,7 @@ Siga estos pasos para buscar contenido DITA en el repositorio de Adobe Experienc
 
    ![](images/dita-element-search.png){width="450" align="center"}
 
-1. *\(Opcional\)* En el campo **Seleccionar directorio de búsqueda**, busque la ubicación en la que desea buscar.
+1. *\(Opcional\)* En el campo **Directorio de búsqueda de Select**, busque la ubicación en la que desea buscar.
 
 1. En el filtro **Elemento DITA**, proporcione **Nombre de elemento**, **Atributo** y un valor que desee buscar. Por ejemplo, para buscar documentos que tengan `author` elemento que sea del creador `@type`, debe proporcionar la información que se muestra en la siguiente captura de pantalla:
 
@@ -287,7 +286,7 @@ Realice los siguientes pasos para buscar archivos en función de su estado de ci
 
 1. Abra la IU de Assets.
 
-1. Seleccione **Filter** en el carril izquierdo.
+1. Select **Filter** en el carril izquierdo.
 1. Escriba la palabra clave de búsqueda en la barra de búsqueda.
 1. Aplique los filtros necesarios desde el carril izquierdo.
 
@@ -353,7 +352,7 @@ Realice los siguientes pasos para ver y administrar el historial de versiones y 
 
    ![](images/version-management-non-dita-files-editor.png){width="650" align="center"}
 
-3. Seleccione el menú desplegable **Menú** de la barra de herramientas y elija una de las siguientes opciones:
+3. Select el menú desplegable **Menú** de la barra de herramientas y elija una de las siguientes opciones:
 
    - **Historial de versiones**: Abre el cuadro de diálogo Historial de versiones, donde puede ver las versiones disponibles del archivo, junto con sus etiquetas y comentarios asociados. Puede comparar versiones y revertirlas a una versión anterior.
 
@@ -368,7 +367,7 @@ Realice los siguientes pasos para ver y administrar el historial de versiones y 
 Realice los siguientes pasos para ver el historial de versiones de un archivo que no es DITA:
 
 1. Obtenga acceso al archivo en **IU de Assets**.
-1. Seleccione el archivo para el que desea ver el historial de versiones.
+1. Select el archivo para el que desea ver el historial de versiones.
 1. En el carril izquierdo, seleccione **Historial de versiones** y elija una versión.
 1. También puede ver las miniaturas de las diferentes versiones en Historial de versiones.
 
