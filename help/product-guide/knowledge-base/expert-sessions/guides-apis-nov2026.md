@@ -42,10 +42,10 @@ En esta sesión:
 ## Recursos relacionados
 
 - **[Descargar la colección de Postman](./assets/aem-guides-api-demo-postman.zip)** que se utilizó en la demostración de la sesión. Abarca la ingesta de contenido, la traducción, la publicación y el posprocesamiento de recursos, e incluye contenido DITA de muestra, un entorno Postman y un archivo LÉAME con pasos de configuración.
-- **Documentación de la API de AEM Guides** - [en Experience League](https://experienceleague.adobe.com/en/docs/experience-manager-guides/using/api-reference/introduction)
+- **Documentación de la API de AEM Guides** - [en Experience League](https://experienceleague.adobe.com/es/docs/experience-manager-guides/using/api-reference/introduction)
 - **Java SDK for AEM Guides (local)** - `com.adobe.aem:aem-guides-sdk-api` en [Maven Central](https://central.sonatype.com/artifact/com.adobe.aem/aem-guides-sdk-api/overview) y la [referencia de Javadoc](https://javadoc.io/doc/com.adobe.aem/aem-guides-sdk-api/latest/index.html)
 - **Java SDK para AEM Guides as a Cloud Service** - `com.adobe.aem:aem-dox-sdk-api` en [Maven Central](https://central.sonatype.com/artifact/com.adobe.aem/aem-dox-sdk-api/overview) y la [referencia de Javadoc](https://javadoc.io/doc/com.adobe.aem/aem-dox-sdk-api/latest/index.html)
-- **Foro de la comunidad**: para interacciones de la comunidad específicas de la sesión en Experience League, visita [Foro de AEM Guides](https://experienceleaguecommunities.adobe.com/t5/experience-manager-guides/bd-p/xml-documentation-discussions).
+- **Foro de la comunidad**: para interacciones de la comunidad específicas de la sesión en Experience League, visita [Foro de AEM Guides](https://experienceleaguecommunities.adobe.com/t5/experience-manager-guides/bd-p/xml-documentation-discussions?profile.language=es).
 
 ## Contáctenos.
 
