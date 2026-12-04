@@ -2,9 +2,9 @@
 user-guide-title: Experience Manager Guides
 user-guide-description: Lea la documentación del producto para Adobe Experience Manager Guides.
 breadcrumb-title: Documentación de AEM Guides
-source-git-commit: f3225fd7090ddfdcba5ec80908d9e300520ae995
+source-git-commit: ab106760f98eb0bb6f7bbabd2bf18506ecbff0a5
 workflow-type: tm+mt
-source-wordcount: '2710'
+source-wordcount: '2716'
 ht-degree: 10%
 ---
 
@@ -650,6 +650,7 @@ ht-degree: 10%
     - [Publicación en AEM Guides](./knowledge-base/expert-sessions/publishing-in-aem-guides-aug25.md)
     - [Revisión de contenido en AEM Guides](./knowledge-base/expert-sessions/review-in-aem-guides-jan2026.md)
     - [AEM GUIDES - MCP](./knowledge-base/expert-sessions/guides-mcp-oct2026.md)
+    - [AEM Guides: API de Rest y Java](./knowledge-base/expert-sessions/guides-apis-nov2026.md)
   - Artículos {#kb-articles}
     - [Información general](./knowledge-base/kb-articles/introduction.md)
     - Creación {#authoring}
