@@ -64,7 +64,7 @@ El panel izquierdo le permite acceder a las siguientes funciones:
 - [Contenido reutilizable](#reusable-content)
 - [Descripción](#outline)
 
-Algunas de las características del panel izquierdo están disponibles en la sección **Más**. Seleccione el icono Más ![](images/Smock_MoreSmallList_18_N.svg) para acceder a las siguientes funciones:
+Algunas de las características del panel izquierdo están disponibles en la sección **Más**. Select ha agregado el icono Más ![](images/Smock_MoreSmallList_18_N.svg) para acceder a las siguientes funciones:
 
 - [Glosario](#glossary)
 - [Condiciones](#conditions)
@@ -101,13 +101,13 @@ De forma predeterminada, puede ver los archivos por títulos. Al pasar el ratón
 
 >[!NOTE]
 >
-> Como administrador, también puede elegir ver la lista de archivos por nombres de archivo en el Editor. Seleccione la opción **Nombre de archivo** en la sección **Archivos del editor muestran la configuración** en **Preferencias de usuario**.
+> Como administrador, también puede elegir ver la lista de archivos por nombres de archivo en el Editor. Select usa la opción **Nombre de archivo** en la sección **Archivos de editor muestran la configuración** en **Preferencias de usuario**.
 
 <details>
     <summary> Crear una nueva colección </summary>
 
 
-Para crear una nueva colección, seleccione el icono + situado junto al panel Colecciones para que aparezca el cuadro de diálogo **Nueva colección**:
+Para crear una nueva colección, Select usa el icono + situado junto al panel Colecciones para que aparezca el cuadro de diálogo **Nueva colección**:
 
 ![](images/favorite-new-collection.PNG){width="300"}
 
@@ -167,7 +167,7 @@ Al seleccionar el icono Repositorio, se obtiene una lista de archivos y carpetas
 
 >[!NOTE]
 >
-> Como administrador, también puede elegir ver la lista de archivos por nombres de archivo en el Editor. Seleccione la opción **Nombre de archivo** en la sección **Archivos del editor muestran la configuración** en **Preferencias de usuario**.
+> Como administrador, también puede elegir ver la lista de archivos por nombres de archivo en el Editor. Select usa la opción **Nombre de archivo** en la sección **Archivos de editor muestran la configuración** en **Preferencias de usuario**.
 
 Se cargan 75 archivos a la vez. Cada vez que selecciona **Cargar más**... se cargan 75 archivos y el botón deja de mostrarse cuando se han enumerado todos los archivos. Esta carga por lotes es eficiente y puede acceder a los archivos más rápido en comparación con cargar todos los archivos existentes en una carpeta.
 
@@ -177,7 +177,7 @@ También puede seleccionar y reproducir un archivo de audio o vídeo en el Edito
 la vista del vídeo. En el menú contextual también tiene las opciones para descargar, cambiar la reproducción
 velocidad o vea la imagen en la imagen.
 
-Seleccione un mapa y pulse Intro o haga doble clic para abrirlo en la **vista Mapa**. Para obtener más información, vea la descripción de la característica **Vista de mapa** en el panel izquierdo. Seleccione un tema y presione Intro o haga doble clic para abrirlo en el [área de edición de contenido](./web-editor-content-editing-area.md). La posibilidad de desplazarse por un archivo y abrirlo directamente desde el Editor ahorra tiempo y aumenta la productividad.
+Select un mapa y pulsa Intro o haz doble clic para abrirlo en la **vista Mapa**. Para obtener más información, vea la descripción de la característica **Vista de mapa** en el panel izquierdo. Select crea un tema y pulsa Intro o haz doble clic para abrirlo en el [área de edición de contenido](./web-editor-content-editing-area.md). La posibilidad de desplazarse por un archivo y abrirlo directamente desde el Editor ahorra tiempo y aumenta la productividad.
 
 
 
@@ -190,7 +190,7 @@ El Editor proporciona filtros mejorados para buscar texto. Puede buscar y filtra
 
 *Aplicar filtros para buscar los archivos que contienen el texto`personal spaceship.`*
 
-Seleccione el icono **Filtro de búsqueda** \(![Icono de filtro de búsqueda](images/filter-search-icon.svg)\) para abrir la ventana emergente Filtro.
+Haga clic en el icono **Filtro de búsqueda** \(![Filtro de búsqueda](images/filter-search-icon.svg)\) para abrir la ventana emergente Filtro.
 
 >[!NOTE]
 >
@@ -212,7 +212,7 @@ Tiene las siguientes opciones para filtrar los archivos y limitar la búsqueda e
 
 **Filtro avanzado**
 
-Seleccione el icono **Filtro avanzado** ![icono de filtro avanzado](images/advanced-filter-gear-icon.svg)para ver el cuadro de diálogo **Filtro avanzado**.
+Select usa el icono **Filtro avanzado** ![filtro avanzado](images/advanced-filter-gear-icon.svg)para ver el cuadro de diálogo **Filtro avanzado**.
 
 Puede ver las siguientes opciones en las fichas **General** y **Avanzado**.
 
@@ -225,11 +225,11 @@ Puede ver las siguientes opciones en las fichas **General** y **Avanzado**.
 
 Esto está sincronizado con el cuadro de búsqueda de la ventana del repositorio. Por ejemplo, si escribe `general purpose` en el cuadro de búsqueda del panel del repositorio, también aparecerá en el cuadro de diálogo **Filtro avanzado** y viceversa.
 
-- **Buscar en**: seleccione la ruta en la que desea buscar los archivos presentes en el repositorio de Adobe Experience Manager.
+- **Buscar en**: Select especifica la ruta de acceso donde desea buscar los archivos presentes en el repositorio de Adobe Experience Manager.
 - **Archivos DITA**: Puede buscar todos los **temas DITA** y **mapas DITA** presentes en la ruta seleccionada. Están seleccionadas de forma predeterminada.
 - **Archivos que no son DITA**: puede buscar **archivos Ditaval**, **archivos de imagen**, **multimedia**, **documentos** y **JSON** en la ruta seleccionada.
 - **Bloqueado por**: muestra una lista de usuarios. La lista se pagina y se carga asincrónicamente, mostrando un conjunto limitado de usuarios a la vez y recuperando más a medida que se desplaza o navega. Esto mejora la velocidad de carga y el rendimiento general, especialmente cuando se trabaja con un gran número de usuarios.
-- **Modificado después de** / **Modificado antes de**: filtra el contenido según la fecha de modificación. Seleccione un intervalo de fechas del calendario o elija una de las siguientes opciones de lapso de tiempo:
+- **Modificado después de** / **Modificado antes de**: filtra el contenido según la fecha de modificación. Select selecciona un intervalo de fechas del calendario o elige una de las siguientes opciones de lapso de tiempo:
   - En las últimas dos horas
   - En la última semana
   - En el último mes
@@ -239,13 +239,13 @@ Esto está sincronizado con el cuadro de búsqueda de la ventana del repositorio
 **Avanzado**
 
 - **Elementos DITA**: también puede buscar valores específicos en los atributos de los elementos DITA especificados.
-  - Seleccione **Agregar elemento** para agregar los elementos, atributos y valores.
+  - Select **Agregar elemento** para agregar los elementos, atributos y valores.
   - Aplique los filtros seleccionados.
 
-- Seleccione **Borrar todo** para borrar todos los filtros aplicados.
+- Select **Borrar todo** para borrar todos los filtros aplicados.
 
 
-- Seleccione el icono **Cerrar filtro** ![cerrar icono](images/close-icon.svg) para cerrar el filtro y volver a la vista de árbol del repositorio.
+- Select usa el icono **Cerrar filtro** ![cerrar icono](images/close-icon.svg) para cerrar el filtro y volver a la vista de árbol del repositorio.
 
   >[!NOTE]
   >
@@ -271,7 +271,7 @@ Puede realizar las siguientes acciones mediante el menú Opciones disponible par
 
 Pasos para crear un nuevo tema:
 
-1. Seleccione **Nuevo** > **Tema**.
+1. Select **Nuevo** > **Tema**.
 1. Se muestra el cuadro de diálogo **Nuevo tema**.
 
    ![](images/create-topic-dialog.png){width="300"}
@@ -292,7 +292,7 @@ Pasos para crear un nuevo tema:
 
 Pasos para crear un nuevo mapa DITA:
 
-1. Seleccione **Nuevo** > **mapa DITA**.
+1. Select **Nuevo** > **mapa DITA**.
 2. Se muestra el cuadro de diálogo **Nuevo mapa**.
 
    ![](images/create-map-dialog.png){width="300"}
@@ -310,7 +310,7 @@ Pasos para crear un nuevo mapa DITA:
 
 Pasos para crear una carpeta nueva:
 
-1. Seleccione **Nueva** > **Carpeta**.
+1. Select **Nuevo** > **Carpeta**.
 2. Se muestra el cuadro de diálogo **Nueva carpeta**.
 
    ![](images/new-folder-dialog_cs.png){width="300"}
@@ -326,7 +326,7 @@ Pasos para crear una carpeta nueva:
 
   ![](images/upload-assets.png){width="300"}
 
-  Puede seleccionar una carpeta en la que desee cargar el archivo y también se mostrará una vista previa de la imagen. Si desea cambiar el nombre del archivo, puede hacerlo en el cuadro de texto del nombre del archivo. Seleccione **Cargar** para completar el proceso de carga del archivo. Si ha arrastrado y soltado un archivo de imagen sobre un tema, el archivo de imagen se agrega en el artículo y también se carga.
+  Puede seleccionar una carpeta en la que desee cargar el archivo y también se mostrará una vista previa de la imagen. Si desea cambiar el nombre del archivo, puede hacerlo en el cuadro de texto del nombre del archivo. Select **Subir** para completar el proceso de carga del archivo. Si ha arrastrado y soltado un archivo de imagen sobre un tema, el archivo de imagen se agrega en el artículo y también se carga.
 
   Si el administrador ha habilitado la opción UUID en *XMLEditorConfig*, verá el UUID de la imagen cargada en la propiedad **Source**.
 
@@ -401,7 +401,7 @@ Las distintas opciones del menú Opciones se explican a continuación:
 
 - **Editar**: abra el archivo para editarlo. Si se trata de un archivo .ditamap/.bookmap, se abrirá en el [Editor de mapas](map-editor-advanced-map-editor.md#) para su edición.
 
-- **Editar en oxígeno**: seleccione esta opción para editar el archivo seleccionado en el complemento Conector de oxígeno. El archivo se abrirá para editarlo.
+- **Editar en oxígeno**: use esta opción en Select para editar el archivo seleccionado en el complemento Conector de oxígeno. El archivo se abrirá para editarlo.
 
   >[!NOTE]
   >
@@ -421,7 +421,7 @@ Las distintas opciones del menú Opciones se explican a continuación:
 - **Duplicate**: utilice esta opción para crear un duplicado o una copia del archivo seleccionado. También tiene la opción de cambiar el nombre del archivo duplicado en la solicitud de recursos duplicados. De forma predeterminada, el archivo se crea con un sufijo \(como nombre de archivo\_1.extensión\). El título del archivo sigue siendo el mismo que el del archivo de origen y el nuevo archivo comienza con la versión 1.0. Todas las referencias, etiquetas y metadatos se copian, mientras que las líneas de base no se copian en el archivo duplicado.
 
 - **Mover a**: utilice esta opción para mover el archivo seleccionado a otra carpeta.
-  - Puede escribir el nombre de la carpeta de destino o elegir **Seleccionar ruta** para seleccionar la carpeta de destino.
+  - Puede escribir el nombre de la carpeta de destino o elegir **Ruta de Select** para seleccionarla.
   - Puede mover un archivo de cualquier tipo a cualquier destino dentro de la carpeta Contenido.
   - Dos archivos no pueden tener el mismo nombre. Por lo tanto, no puede mover un archivo a una carpeta en la que ya existe un archivo con el mismo nombre.
 
@@ -532,7 +532,7 @@ De forma predeterminada, puede ver los archivos por títulos. Al pasar el ratón
 
 >[!NOTE]
 >
->Como administrador, también puede elegir ver el nombre de archivo del mapa principal que está abierto actualmente en la vista de mapa. Seleccione la opción **Nombre de archivo** de la sección **Archivos del editor muestran la configuración** en **Preferencias de usuario**.
+>Como administrador, también puede elegir ver el nombre de archivo del mapa principal que está abierto actualmente en la vista de mapa. Select usa la opción **Nombre de archivo** de la sección **Archivos del editor muestran la configuración** en **Preferencias de usuario**.
 
 
 Cuando se abre un mapa en la vista de mapa, el título del mapa actual se muestra en el centro de la barra de pestañas. Si el título es demasiado largo, se muestran puntos suspensivos y también puede pasar el ratón por encima del título para ver el título completo en la información del objeto.
@@ -555,7 +555,7 @@ Puede realizar las siguientes acciones mediante el menú Opciones del archivo de
 
 - **Editar**: abre el archivo de asignación para editarlo en el Editor de mapas.
 
-- **Seleccionar todo**: seleccione todos los archivos del mapa.
+- **Select all**: Select todos los archivos del mapa.
 
 - **Borrar selección**: Anule la selección de los archivos seleccionados en el mapa.
 
@@ -587,13 +587,13 @@ Puede realizar las siguientes acciones mediante el menú Opciones del archivo de
   >[!NOTE]
   >
   > Esta función está habilitada de forma predeterminada. Si prefiere no utilizar esta función en su entorno, póngase en contacto con el equipo de éxito del cliente.
-- **Descargar mapa**: Seleccione esta opción para abrir el cuadro de diálogo **Descargar mapa**.
+- **Descargar mapa**: Select usa esta opción para abrir el cuadro de diálogo **Descargar mapa**.
 
   En el cuadro de diálogo **Descargar mapa**, puede elegir las siguientes opciones:
 
-  **Usar Línea Base**: Seleccione esta opción para obtener una lista de Líneas Base creadas para el mapa DITA. Si desea descargar el archivo de asignación y su contenido en función de una Línea base específica, seleccione la Línea base en la lista desplegable. Para obtener más información acerca de cómo trabajar con líneas de base, vea [Trabajar con línea de base](./generate-output-use-baseline-for-publishing.md).
+  **Usar Línea Base**: Select esta opción para obtener una lista de Líneas Base creadas para el mapa DITA. Si desea descargar el archivo de asignación y su contenido en función de una Línea base específica, seleccione la Línea base en la lista desplegable. Para obtener más información acerca de cómo trabajar con líneas de base, vea [Trabajar con línea de base](./generate-output-use-baseline-for-publishing.md).
 
-  **Acoplar jerarquía de archivos**: seleccione esta opción para guardar todos los temas a los que se hace referencia y los archivos multimedia en una sola carpeta.
+  **Acoplar jerarquía de archivos**: Select usa esta opción para guardar todos los temas a los que se hace referencia y los archivos multimedia en una sola carpeta.
 
   También puede descargar el archivo de asignación sin seleccionar ninguna opción. En ese caso, se descargan las últimas versiones persistentes de los temas a los que se hace referencia y los archivos multimedia.
 
@@ -601,7 +601,7 @@ Puede realizar las siguientes acciones mediante el menú Opciones del archivo de
 
   Recibirá la notificación de mapa listo para descarga si el mapa está listo para descargarse. En caso de que la descarga falle, recibirá la notificación de que la descarga del mapa ha fallado.
 
-  Puede acceder al vínculo de descarga desde la bandeja de entrada de notificaciones de Adobe Experience Manager. Seleccione la notificación de asignación generada en la bandeja de entrada para descargar la asignación en formato .zip.
+  Puede acceder al vínculo de descarga desde la bandeja de entrada de notificaciones de Adobe Experience Manager. Select muestra la notificación de asignación generada en la bandeja de entrada para descargar la asignación en formato .zip.
 
   >[!NOTE]
   >
@@ -661,12 +661,12 @@ De forma predeterminada, puede ver los archivos por títulos. Al pasar el ratón
 
 >[!NOTE]
 >
-> Como administrador, también puede elegir ver la lista de archivos por nombres de archivo en el Editor. Seleccione la opción **Nombre de archivo** de la sección **Archivos del editor muestran la configuración** en **Preferencias de usuario**.
+> Como administrador, también puede elegir ver la lista de archivos por nombres de archivo en el Editor. Select usa la opción **Nombre de archivo** de la sección **Archivos del editor muestran la configuración** en **Preferencias de usuario**.
 
 Para añadir un fichero DITA al panel Contenido reutilizable, utilice cualquiera de los métodos siguientes:
 
-- Seleccione el icono **+** junto a Contenido reutilizable para abrir el cuadro de diálogo **Seleccionar archivo**.
-- Seleccione el archivo que desea agregar y, a continuación, elija **Seleccionar**. También puede buscar archivos específicos mediante la opción de búsqueda por filtro. Para obtener más información, vea [Otras características del editor](./web-editor-other-features.md).
+- Select muestra el icono **+** junto a Contenido reutilizable para abrir el cuadro de diálogo **Archivo Select**.
+- Select el archivo que deseas agregar y luego elige **Select**. También puede buscar archivos específicos mediante la opción de búsqueda por filtro. Para obtener más información, vea [Otras características del editor](./web-editor-other-features.md).
 
 
 
@@ -699,7 +699,7 @@ Para insertar contenido desde el panel Contenido reutilizable, utilice cualquier
 
   >[!NOTE]
   >
-  > Seleccione un archivo y, a continuación, seleccione **Vista previa** en el menú **Opciones** para obtener una vista previa del archivo sin abrirlo. También puede obtener una vista previa de las referencias presentes en un tema. La ID de referencia aparece en la ventana.
+  > Select un archivo y, a continuación, seleccione **Vista previa** en el menú **Opciones** para obtener una vista previa del archivo sin abrirlo. También puede obtener una vista previa de las referencias presentes en un tema. La ID de referencia aparece en la ventana.
   >
   > La opción **Preview** también está disponible en el menú **Options** de un elemento, lo que le proporciona una vista previa rápida del elemento antes de insertarlo.
 
@@ -776,8 +776,8 @@ Para insertar un término del glosario, simplemente arrastre y suelte la entrada
 Realice los siguientes pasos para buscar términos de texto y reemplazarlos por abreviaciones de glosario:
 
 1. Abra el tema o mapa DITA en el que desee buscar y convertir el texto o los términos.
-1. Seleccione el panel del glosario para ver los términos del glosario presentes en el mapa raíz. Puede arrastrar y soltar estos términos para agregarlos al tema abierto.
-1. Seleccione la herramienta **punto interactivo** \( ![](images/hotspot-icon.svg)\) en el panel Glosario para buscar y convertir términos de texto específicos en abreviaturas de glosario vinculadas. Además, viceversa, puede utilizarla para buscar abreviaturas de glosarios y convertirlas en términos de texto.
+1. Select en el panel del glosario para ver los términos del glosario presentes en el mapa raíz. Puede arrastrar y soltar estos términos para agregarlos al tema abierto.
+1. Select la herramienta \( ![](images/hotspot-icon.svg)\) **punto interactivo** del panel Glosario para buscar y convertir términos de texto específicos en abreviaturas de glosario vinculadas. Además, viceversa, puede utilizarla para buscar abreviaturas de glosarios y convertirlas en términos de texto.
 
 </details>
 
@@ -787,7 +787,7 @@ Puede configurar las siguientes opciones de la herramienta Punto interactivo:
 ![](images/glossary-hotspot-tool.png){width="300"}
 
 
-- **Claves de glosario**: seleccione las claves de glosario del mapa DITA que desee utilizar para la búsqueda en el tema seleccionado. Las claves seleccionadas se muestran a continuación. Para quitar una clave seleccionada, seleccione el icono **Quitar**.
+- **Claves de glosario**: Select las claves de glosario del mapa DITA que desea utilizar para la búsqueda en el tema seleccionado. Las claves seleccionadas se muestran a continuación. Para quitar una clave seleccionada, seleccione el icono **Quitar**.
 
 - **Temas**: elige el **Tema actual** abierto en el Editor, todos los **Temas abiertos** en el mapa actual o el **Mapa actual** que se está editando en el Editor de mapas para buscar los términos.
 - **Filtrar temas por estado**: puede optar por limitar la búsqueda a los temas que tengan el estado de documento seleccionado. Los temas pueden estar en estado Borrador, Editar, En revisión, Aprobado, Revisado, Listo o en cualquiera de los estados configurados por la organización.
@@ -798,11 +798,11 @@ Puede configurar las siguientes opciones de la herramienta Punto interactivo:
   - **Convertir solo la primera instancia**: si hay varias instancias del término buscado en un tema, solo se convierte la primera instancia.
   - **Bloquear archivo antes de la conversión**: el archivo buscado está bloqueado antes de que se conviertan los términos.
   - **Crear una nueva versión después de la conversión**: se crea una nueva versión del tema una vez completada la conversión de términos.
-- El botón **Siguiente** aparece si selecciona la opción **Manualmente para cada tema**. Seleccione **Siguiente** para convertir los términos de cada tema en función de la configuración seleccionada. Solicita la conversión de términos en cada tema y se mueve al siguiente archivo. Puede elegir convertir un término u omitirlo y pasar al siguiente.
+- El botón **Siguiente** aparece si selecciona la opción **Manualmente para cada tema**. Select **Siguiente** para convertir los términos de cada tema en función de la configuración seleccionada. Solicita la conversión de términos en cada tema y se mueve al siguiente archivo. Puede elegir convertir un término u omitirlo y pasar al siguiente.
 
   ![](images/manual-convert-skip.png){width="300"}
 
-- El botón **Convertir** aparece si selecciona la opción **Automáticamente para todos los temas**. Seleccione **Convertir** para convertir todos los términos encontrados en el documento a abreviaturas de glosario vinculadas.
+- El botón **Convertir** aparece si selecciona la opción **Automáticamente para todos los temas**. Select **Convert** para convertir todos los términos encontrados en el documento a abreviaturas de glosario vinculadas.
 
 Se muestra una lista de **temas actualizados** con los términos convertidos y **temas con error**. Pase el ratón sobre el icono de información cerca de Temas con error para ver los detalles del error.
 
@@ -1052,9 +1052,9 @@ También puede cambiar el valor del esquema del asunto mediante la lista despleg
 
 Siga estos pasos para cambiar el valor:
 
-1. Seleccione un atributo del menú desplegable **Atributo**.
+1. Select ha agregado un atributo del menú desplegable **Atributo**.
 1. Seleccione **Editar**.
-1. Seleccione el valor requerido de la lista desplegable **Valor**.
+1. Select usa el valor requerido de la lista desplegable **Valor**.
 1. Seleccione **Actualizar**.
 
 También puede aplicar valores para un atributo seleccionando varios valores en la lista desplegable.
@@ -1103,11 +1103,11 @@ Los fragmentos de código son pequeños fragmentos de contenido que se pueden re
 
 Para agregar un fragmento de código, utilice cualquiera de los métodos siguientes:
 
-1. Seleccione el icono **+** junto a Fragmentos para abrir el cuadro de diálogo **Nuevo fragmento**.
+1. Select muestra el icono **+** junto a Fragmentos para abrir el cuadro de diálogo **Nuevo fragmento**.
 
    ![](images/snippet-new-dialog.png){width="300"}
 
-   En el cuadro de diálogo Nuevo fragmento de código, escriba un Título que aparezca en el panel Fragmentos de código, una Descripción, seleccione un Formato (DITA o HTML) para el contenido y proporcione un código del contenido del fragmento de código que desee crear. Seleccione **Crear** para guardar y crear el fragmento.
+   En el cuadro de diálogo Nuevo fragmento de código, escriba un Título que aparezca en el panel Fragmentos de código, una Descripción, seleccione un Formato (DITA o HTML) para el contenido y proporcione un código del contenido del fragmento de código que desee crear. Select **Crear** para guardar y crear el fragmento.
 
 2. En el área de edición de contenido, haga clic con el botón secundario en la ruta de exploración del elemento que desee usar como fragmento y elija **Crear fragmento** en el menú contextual. Aparecerá el cuadro de diálogo Nuevo fragmento con el código XML del elemento seleccionado rellenado en el campo **Contenido**. Escriba **Title** y **Description** para el fragmento y seleccione **Create** para guardar el fragmento.
 
@@ -1121,7 +1121,7 @@ Para agregar un fragmento de código, utilice cualquiera de los métodos siguien
 
 Para insertar un fragmento de código, utilice cualquiera de los métodos siguientes:
 
-- Seleccione un fragmento de código del panel Fragmentos de código y arrástrelo y suéltelo en la ubicación deseada del tema. También puede utilizar las opciones de filtro de la parte superior del panel Fragmentos de código para restringir la vista:
+- Select un fragmento del panel Fragmentos de código y arrástrelo y suéltelo en la ubicación deseada del tema. También puede utilizar las opciones de filtro de la parte superior del panel Fragmentos de código para restringir la vista:
 
   - **Mostrar todos los fragmentos**: enumera todos los fragmentos disponibles, incluidos los formatos DITA y HTML.
   - **Mostrar solo los fragmentos aplicables**: filtra la lista para mostrar solo los fragmentos que sean relevantes para el tema o contexto actual. Por ejemplo, si está trabajando en un tema DITA, los fragmentos de HTML se excluirán de la lista para garantizar la precisión contextual.
@@ -1147,7 +1147,7 @@ De forma predeterminada, puede ver los archivos por títulos. Al pasar el ratón
 
 >[!NOTE]
 >
-> Como administrador, también puede elegir ver la lista de archivos en el Editor. Seleccione la opción **Nombre de archivo** de la sección **Archivos del editor muestran la configuración** en **Preferencias de usuario**.
+> Como administrador, también puede elegir ver la lista de archivos en el Editor. Select usa la opción **Nombre de archivo** de la sección **Archivos del editor muestran la configuración** en **Preferencias de usuario**.
 
 Para aprender a crear plantillas personalizadas, vea [Crear asignaciones basadas en plantillas personalizadas](./create-maps-customized-templates.md).
 
@@ -1181,7 +1181,7 @@ De forma predeterminada, puede ver los archivos por títulos. Al pasar el ratón
 
 >[!NOTE]
 >
-> Como administrador, también puede elegir ver la lista de nombres de archivo en el Editor. Seleccione la opción **Nombre de archivo** de la sección **Archivos del editor muestran la configuración** en **Preferencias de usuario**.
+> Como administrador, también puede elegir ver la lista de nombres de archivo en el Editor. Select usa la opción **Nombre de archivo** de la sección **Archivos del editor muestran la configuración** en **Preferencias de usuario**.
 
 La función Buscar y reemplazar se puede utilizar en dos modos distintos, según sus necesidades:
 
@@ -1204,7 +1204,7 @@ Para realizar la búsqueda global y reemplazar con el modo Source, realice los s
 
 1. Abra el panel **Buscar y reemplazar** global.
 1. Habilitar la opción **Usar el modo de origen**.
-1. Seleccione el menú desplegable **Ruta** y elija una de las siguientes opciones para realizar la búsqueda.
+1. Select usa el menú desplegable **Ruta** y selecciona una de las siguientes opciones para realizar la búsqueda.
 
    - **Ruta**: para buscar en la ruta seleccionada
    - **Mapa**: para buscar en algún mapa específico desde el repositorio o las colecciones
@@ -1219,7 +1219,7 @@ Para realizar la búsqueda global y reemplazar con el modo Source, realice los s
 
    - **Tipo de archivo**: elige el tipo de archivo; **Temas** y **Mapas** en los que deseas buscar el texto
    - **Estado del documento**: puede seleccionar un estado del documento entre las opciones disponibles. Las opciones de estado del documento mostradas se derivan de los perfiles de carpeta. Representan el conjunto combinado de todos los estados de documento posibles en esos perfiles. Los estados predeterminados incluyen En revisión, Listo, Borrador, Aprobado, Editar y Revisado.
-   - **Última modificación**: filtre el contenido en función de la fecha de modificación. Seleccione un intervalo de fechas del calendario o elija una de las siguientes opciones de lapso de tiempo:
+   - **Última modificación**: filtre el contenido en función de la fecha de modificación. Select selecciona un intervalo de fechas del calendario o elige una de las siguientes opciones de lapso de tiempo:
 
      - En las últimas 2 horas
      - En la última semana
@@ -1234,22 +1234,22 @@ Para realizar la búsqueda global y reemplazar con el modo Source, realice los s
 
    ![](images/search-icon.png){width="350"}
 
-1. Seleccione un archivo de la lista de resultados de la búsqueda. El archivo se abre en la vista de Source con el término buscado resaltado en el contenido.
+1. Select un archivo de la lista de resultados de búsqueda. El archivo se abre en la vista de Source con el término buscado resaltado en el contenido.
 
 1. Escriba el término que desea usar como reemplazo en el campo **Reemplazar con**. Para personalizar el modo en que se aplican los reemplazos, haga clic en el icono **Configuración** situado junto al campo y elija entre las opciones disponibles.
 
-   - **Reemplazar archivos desbloqueados**: seleccione esta opción para permitir el reemplazo en los archivos desbloqueados.
+   - **Reemplazar archivos desbloqueados**: Select usa esta opción para permitir el reemplazo en los archivos desbloqueados.
 
-   - **Crear nueva versión después de reemplazar**: seleccione esta opción si desea crear una nueva versión del tema en el que decida reemplazar el texto. También puede proporcionar comentarios sobre la versión que se agregarán con cada archivo actualizado. Si no selecciona esta opción, los cambios se guardan en la versión actual del tema y no se crea ninguna nueva versión.
+   - **Crear nueva versión después de reemplazar**: Select utiliza esta opción si desea crear una nueva versión del tema en el que decida reemplazar el texto. También puede proporcionar comentarios sobre la versión que se agregarán con cada archivo actualizado. Si no selecciona esta opción, los cambios se guardan en la versión actual del tema y no se crea ninguna nueva versión.
 
    ![](images/replace-settings-source-mode.png){width="350"}
 
 
-1. Seleccione **Reemplazar repetición** para reemplazar la cadena de búsqueda resaltada actualmente en el tema o seleccione las flechas superior e inferior para pasar a la repetición siguiente o anterior del texto.
+1. Select **Reemplazar repetición** para reemplazar la cadena de búsqueda resaltada actualmente en el tema o seleccionar las flechas superior e inferior para pasar a la siguiente o anterior aparición del texto.
 
    ![](images/replace-occurrence.png){width="350"}
 
-1. Seleccione **Reemplazar todo** para reemplazar todas las ocurrencias de la cadena buscada en todos los archivos buscados con la cadena de reemplazo especificada de una sola vez. Se le mostrará una notificación después de reemplazar todas las ocurrencias.
+1. Select **Reemplazar todo** para reemplazar todas las apariciones de la cadena buscada en todos los archivos buscados con la cadena de reemplazo especificada en un solo uso. Se le mostrará una notificación después de reemplazar todas las ocurrencias.
 
    ![](images/replace-all.png){width="350"}
 
@@ -1289,7 +1289,7 @@ Solo se puede realizar una operación de reemplazo total a la vez en todo el sis
 Para realizar la búsqueda global y reemplazar sin el modo Source, realice los siguientes pasos:
 
 1. Abra el panel **Buscar y reemplazar** global.
-1. Seleccione el menú desplegable **Ruta** y elija una de las siguientes opciones para realizar la búsqueda.
+1. Select usa el menú desplegable **Ruta** y elige una de las siguientes opciones para realizar la búsqueda.
 
    - **Ruta**: para buscar en la ruta seleccionada
    - **Mapa**: para buscar en algún mapa específico desde el repositorio o las colecciones
@@ -1300,9 +1300,9 @@ Para realizar la búsqueda global y reemplazar sin el modo Source, realice los s
 1. Escriba la cadena de búsqueda en el campo **Buscar**. Para reducir los resultados, seleccione el icono **Filtro** junto al campo Buscar y seleccione los siguientes filtros:
 
 
-   - **Sólo palabras completas**: seleccione esta opción si desea buscar toda la cadena de búsqueda. Por ejemplo, si introduce &quot;over&quot; en la cadena de búsqueda, el resultado de la búsqueda devolverá todos los archivos que contengan palabras como &quot;over&quot; e &quot;overview&quot;. Si desea restringir la búsqueda para que devuelva el término exacto introducido, seleccione esta opción.
+   - **Sólo palabras completas**: Select utiliza esta opción si desea buscar toda la cadena de búsqueda. Por ejemplo, si introduce &quot;over&quot; en la cadena de búsqueda, el resultado de la búsqueda devolverá todos los archivos que contengan palabras como &quot;over&quot; e &quot;overview&quot;. Si desea restringir la búsqueda para que devuelva el término exacto introducido, seleccione esta opción.
 
-   - **Incluir referencias indirectas**: seleccione esta opción si desea buscar la cadena en las referencias indirectas también dentro del mapa DITA. De forma predeterminada, esta opción está desactivada, por lo que la búsqueda solo se realiza en las referencias directas.
+   - **Incluir referencias indirectas**: Select esta opción si desea buscar la cadena en las referencias indirectas también dentro del mapa DITA. De forma predeterminada, esta opción está desactivada, por lo que la búsqueda solo se realiza en las referencias directas.
 
    ![](images/find-filters.png){width="350"}
 
@@ -1310,22 +1310,22 @@ Para realizar la búsqueda global y reemplazar sin el modo Source, realice los s
 
    ![](images/search-icon.png){width="350"}
 
-1. Seleccione un archivo de la lista de resultados de la búsqueda. El archivo se abre en la vista Autor del área de edición de contenido con el término buscado resaltado en el contenido.
+1. Select un archivo de la lista de resultados de búsqueda. El archivo se abre en la vista Autor del área de edición de contenido con el término buscado resaltado en el contenido.
 
 1. Escriba el término que desea usar como reemplazo en el campo **Reemplazar con**. Para personalizar el modo en que se aplican los reemplazos, haga clic en el icono **Configuración** situado junto al campo y elija entre las opciones disponibles.
 
-   - **Bloquear archivo antes de reemplazar**: seleccione esta opción si desea bloquear un archivo automáticamente antes de reemplazar la cadena de búsqueda. Esta configuración es más relevante en el caso de que el administrador haya habilitado la configuración para bloquear un archivo antes de editarlo. Con la configuración del servidor habilitada, debe seleccionar esta opción. Evitará que el cuadro de diálogo de bloqueo de archivos le pida que bloquee todos los archivos antes de realizar cualquier cambio. Si no selecciona esta opción, aparecerá un mensaje antes de abrir un archivo para editarlo.
+   - **Bloquear archivo antes de reemplazar**: Select utiliza esta opción si desea bloquear un archivo automáticamente antes de reemplazar la cadena de búsqueda. Esta configuración es más relevante en el caso de que el administrador haya habilitado la configuración para bloquear un archivo antes de editarlo. Con la configuración del servidor habilitada, debe seleccionar esta opción. Evitará que el cuadro de diálogo de bloqueo de archivos le pida que bloquee todos los archivos antes de realizar cualquier cambio. Si no selecciona esta opción, aparecerá un mensaje antes de abrir un archivo para editarlo.
 
-   - **Crear nueva versión después de reemplazar**: seleccione esta opción si desea crear una nueva versión del tema en el que decida reemplazar el texto. También puede proporcionar comentarios sobre la versión que se agregarán con cada archivo actualizado. Si no selecciona esta opción, los cambios se guardan en la versión actual del tema y no se crea ninguna nueva versión.
+   - **Crear nueva versión después de reemplazar**: Select utiliza esta opción si desea crear una nueva versión del tema en el que decida reemplazar el texto. También puede proporcionar comentarios sobre la versión que se agregarán con cada archivo actualizado. Si no selecciona esta opción, los cambios se guardan en la versión actual del tema y no se crea ninguna nueva versión.
 
    ![](images/replace-settings.png){width="350"}
 
 
-1. Seleccione **Reemplazar repetición** para reemplazar la cadena de búsqueda resaltada actualmente en el tema o seleccione las flechas superior e inferior para pasar a la repetición siguiente o anterior del texto
+1. Select **Reemplazar repetición** para reemplazar la cadena de búsqueda resaltada actualmente en el tema o seleccionar las flechas superior e inferior para pasar a la siguiente o anterior aparición del texto
 
    ![](images/replace-occurrence.png){width="350"}
 
-1. Seleccione **Reemplazar todo** para reemplazar todas las ocurrencias del término buscado en un solo archivo con el término de reemplazo en una sola vez. Se mostrará una notificación después de reemplazar todas las ocurrencias en el archivo seleccionado.
+1. Select **Reemplazar todo** para reemplazar todas las apariciones del término buscado en un solo archivo con el término de reemplazo en una sola vez. Se mostrará una notificación después de reemplazar todas las ocurrencias en el archivo seleccionado.
 
    >[!NOTE]
    >
@@ -1363,7 +1363,7 @@ El panel de revisión muestra las tareas de revisión. De forma predeterminada, 
 
 >[!NOTE]
 >
-> Como administrador, también puede elegir ver la lista de archivos por nombres de archivo en el Editor. Seleccione la opción **Nombre de archivo** de la sección **Archivos del editor muestran la configuración** en **Preferencias de usuario**.
+> Como administrador, también puede elegir ver la lista de archivos por nombres de archivo en el Editor. Select usa la opción **Nombre de archivo** de la sección **Archivos del editor muestran la configuración** en **Preferencias de usuario**.
 
 Como autor, puede dirigir los comentarios de un tema mediante el Editor.
 
@@ -1373,10 +1373,10 @@ Como autor, puede dirigir los comentarios de un tema mediante el Editor.
 
 Para ver los comentarios de revisión de las tareas de revisión activas que están presentes en los proyectos, realice los siguientes pasos:
 
-1. Seleccione Revisar en el panel izquierdo. Se abre el panel **Revisar**.  Se muestran todos los proyectos de revisión y las tareas de revisión activas dentro de los proyectos de revisión de los que forma parte.
+1. Revisión de Select en el panel izquierdo. Se abre el panel **Revisar**.  Se muestran todos los proyectos de revisión y las tareas de revisión activas dentro de los proyectos de revisión de los que forma parte.
 
    ![](images/web-editor-review-panel.png){width="300"}
-1. Seleccione un proyecto de revisión y, a continuación, seleccione una tarea de revisión de la lista para abrirla.
+1. Select crea un proyecto de revisión y, a continuación, selecciona una tarea de revisión de la lista para abrirla.
 1. Puede seleccionar el icono **Abrir panel del proyecto** para abrir el proyecto en la **consola Proyectos**.
 
    ![](images/web-editor-project-dashboard.png){width="300"}
@@ -1385,7 +1385,7 @@ Para ver los comentarios de revisión de las tareas de revisión activas que est
 
    - Escriba el término de búsqueda o el texto que desee encontrar en el título del proyecto. A continuación, pulse Intro para realizar la búsqueda. Por ejemplo, puede buscar todos los proyectos con el término &quot;espacio&quot; en el título.
 
-   - Seleccione ![](images/filter-search-icon.svg) para abrir el cuadro de diálogo **Filtro**. Puede seleccionar todos los proyectos o solo los específicos. Los proyectos seleccionados se enumeran en el panel **Revisar**.
+   - Select ![](images/filter-search-icon.svg) para abrir el cuadro de diálogo **Filtro**. Puede seleccionar todos los proyectos o solo los específicos. Los proyectos seleccionados se enumeran en el panel **Revisar**.
 
      ![](images/active-review-select-project.png){width="300"}
 
