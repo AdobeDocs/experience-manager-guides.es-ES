@@ -14,9 +14,9 @@ feature_v2:
 role_v2:
   - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
     internal-label: Leader
-source-git-commit: a3144f0078b2073289043befacc5e2358b9c0e02
+source-git-commit: 01a88b2120f156893f2346b5ee1a668b54936fb1
 workflow-type: tm+mt
-source-wordcount: '816'
+source-wordcount: '892'
 ht-degree: 0%
 ---
 # Se han corregido problemas en la versión 5.2.0 del paquete de servicio 3 (noviembre de 2026)
@@ -56,7 +56,7 @@ Obtenga información acerca de [instrucciones de actualización para el Service 
 
 ## Línea de base
 
-- La selección de línea de base guardada de un ajuste preestablecido se muestra incorrectamente como *Sin línea de base* después de eliminarse la línea de base o mientras se sigue creando una línea de base dinámica. (GUIDES-52690)
+- La selección de línea de base guardada de un ajuste preestablecido se muestra incorrectamente como *Sin línea de base* después de que se elimine la línea de base o mientras se siga creando una línea de base dinámica. (GUIDES-52690)
 - En algunos casos, las líneas base dinámicas permanecen atascadas en el estado de procesamiento después de una regeneración fallida, lo que provoca que la generación de exportaciones y salidas utilice temas y versiones de asignación obsoletos sin mostrar ningún error. (GUIDES-56739)
 
 ## Revisión
@@ -69,6 +69,11 @@ Obtenga información acerca de [instrucciones de actualización para el Service 
 - La API de movimiento, la API de cambio de nombre y la IU de Assets impiden cambiar el nombre de un recurso DITA con un nombre de archivo basado en GUID a un nombre de archivo legible en lenguaje natural. Ahora se puede cambiar el nombre de Assets por nombres de archivo legibles en lenguaje natural, pero aún no se permite cambiar el nombre de un nombre de archivo basado en GUID por otro basado en GUID. (GUIDES-43006, GUIDES-59684)
 - Cuando un recurso no DITA, como una imagen, que se migró de una configuración sin UUID a una configuración de UUID se revierte o bifurca a otra versión, su UUID cambia. Las referencias existentes al recurso ya no se resuelven y la imagen aparece rota en los temas que hacen referencia a él. (GUIDES-58414)
 - Al instalar el Service Pack de Experience Manager Guides se eliminan las herramientas externas previamente instaladas, como ACS Commons, de la sección **Herramientas** de AEM. (GUIDES-60365)
+
+## Conector de oxígeno
+
+- Al abrir un mapa DITA grande en Oxygen XML Author mediante el conector UUID AEM Guides, Oxygen deja de responder y la comprobación del mapa tarda más de lo esperado. (GUIDES-13646)
+- Al crear un archivo abierto a través del conector UUID AEM Guides en Oxygen XML Author, el Selector de atributos solo muestra valores de atributo del perfil de carpeta global. No se muestran los valores definidos en el perfil de nivel de carpeta aplicado a la carpeta del archivo. (GUIDES-62204)
 
 ## Problemas conocidos
 

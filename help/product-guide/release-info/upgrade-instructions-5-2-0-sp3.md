@@ -9,10 +9,10 @@ product_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: aa4de29e96d7e140730c6c36c925b906429944f8
+source-git-commit: 01a88b2120f156893f2346b5ee1a668b54936fb1
 workflow-type: tm+mt
-source-wordcount: '913'
-ht-degree: 3%
+source-wordcount: '926'
+ht-degree: 4%
 ---
 # Instrucciones de actualización para la versión 5.2.0 del paquete de servicio 3 (noviembre de 2026)
 
@@ -53,6 +53,7 @@ Para obtener más información, vea [Configurar y usar el JAR de API del reposit
 
 | Versión | Ventanas de conector de oxígeno | Conector de oxígeno Mac | Editar en ventanas de oxígeno | Editar en Oxygen Mac |
 | --- | --- | --- |--- |--- |
+| Paquete de servicio 3 (UUID) de 5.2.0 | 3.9-uuid.2 | 3.9-uuid.2 | 2,3 | 2,3 |
 | Paquete de servicio 3 (UUID) de 5.2.0 | 3.8-uuid.1 | 3.8-uuid.1 | 2,3 | 2,3 |
 
 ### Versión de plantilla de base de conocimiento
